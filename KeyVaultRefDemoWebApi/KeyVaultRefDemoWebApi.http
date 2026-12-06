@@ -1,0 +1,6 @@
+@KeyVaultRefDemoWebApi_HostAddress = http://localhost:5018
+
+GET {{KeyVaultRefDemoWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
